@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-surface-variant":"#50443f","on-tertiary-fixed":"#2b1700","on-error-container":"#93000a","inverse-on-surface":"#f3f0eb","inverse-surface":"#31302d","primary":"#241006","on-background":"#1c1c19","on-secondary-fixed-variant":"#930001","on-primary-fixed":"#2b160b","surface-container-high":"#ebe8e3","on-primary":"#ffffff","background":"#fcf9f4","inverse-primary":"#e5beac","surface-dim":"#dcdad5","secondary-fixed-dim":"#ffb4a8","surface":"#fcf9f4","primary-fixed":"#ffdbcb","tertiary-fixed":"#ffddb9","on-secondary-fixed":"#410000","on-secondary":"#ffffff","primary-fixed-dim":"#e5beac","surface-container":"#f0ede9","outline-variant":"#d3c3bc","on-tertiary-container":"#bc8642","error-container":"#ffdad6","tertiary-container":"#3e2400","on-error":"#ffffff","surface-variant":"#e5e2dd","surface-container-highest":"#e5e2dd","surface-container-low":"#f6f3ee","surface-container-lowest":"#ffffff","secondary-container":"#d83829","primary-container":"#3b2418","outline":"#82746f","surface-bright":"#fcf9f4","on-primary-fixed-variant":"#5c4133","secondary":"#b51c12","on-tertiary":"#ffffff","surface-tint":"#755849","on-primary-container":"#ac8979","on-tertiary-fixed-variant":"#663e00","error":"#ba1a1a","tertiary-fixed-dim":"#f8bb72","tertiary":"#221200","on-surface":"#1c1c19","on-secondary-container":"#fffbff","secondary-fixed":"#ffdad5"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-xs":"0.25rem","gutter-md":"1.5rem","gutter-lg":"2rem","margin-md":"2rem","space-xl":"2.5rem","space-lg":"1.5rem","margin-lg":"3.5rem","gutter":"1rem","space-sm":"0.5rem","margin":"1rem","space-md":"1rem"},fontFamily:{"headline-lg-mobile":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"label-sm":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"display-lg-mobile":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"label-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"]},fontSize:{"headline-lg-mobile":["26px",{lineHeight:"34px",letterSpacing:"-0.015em",fontWeight:"700"}],"body-lg":["18px",{lineHeight:"28px",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.04em",fontWeight:"700"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.015em",fontWeight:"700"}],"body-sm":["13px",{lineHeight:"20px",fontWeight:"400"}],"headline-md":["24px",{lineHeight:"32px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-sm":["20px",{lineHeight:"28px",fontWeight:"600"}],"body-md":["15px",{lineHeight:"24px",fontWeight:"400"}],"display-lg-mobile":["34px",{lineHeight:"42px",letterSpacing:"-0.02em",fontWeight:"800"}],"display-lg":["48px",{lineHeight:"56px",letterSpacing:"-0.02em",fontWeight:"800"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.02em",fontWeight:"600"}],"label-lg":["14px",{lineHeight:"20px",letterSpacing:"0.01em",fontWeight:"600"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(59,36,24,0.06)]"><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4"><div class="flex items-center gap-4 shrink-0"><img alt="Oasis x Yosusi Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmF7tQPbAHqFc6K156i_QTjH0v8ACyDniWjA8C4Hljat4sxKfVsArs-iyTGgSQPq48Nknt8-qMJb1TlNyvMF5vig8d5Zsj7yvIuznT0fpEmFJ4yFE9Y-Hm1OaffSBQlMTxH3TDAwZLQLHfJh5bfihnsXVlsD_OdtrYzO3fFI9IfojikxwF6zcKNrPt83rQCFpkW15g66Ov6kIqpY7S7DQMoUqIPn-ewFxBl9NlhaI"/><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">Oasis x Yosusi</span><span class="font-label-sm text-label-sm text-on-surface-variant hidden sm:inline-block">Metro Square Mertoyudan</span></div><div class="hidden xl:flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface"><span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span><span class="font-label-sm text-label-sm">Buka Setiap Hari 09.00 - 22.00 WIB</span></div></div><nav class="hidden lg:flex items-center gap-6" data-active-classes="bg-primary-container text-on-primary font-bold rounded-lg px-3 py-1.5"><a aria-current="page" class="transition-colors bg-primary-container text-on-primary font-bold rounded-lg px-3 py-1.5" data-path="tentang-kami" href="#">Tentang Kami</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="menu-unggulan" href="#">Menu Unggulan</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="fasilitas-suasana" href="#">Fasilitas &amp; Suasana</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="lokasi-jam-buka" href="#">Lokasi &amp; Jam Buka</a><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="ulasan" href="#">Ulasan</a></nav><div class="flex items-center gap-3 shrink-0"><a class="hidden sm:inline-flex items-center px-4 py-2 rounded-lg bg-surface-container-high text-on-surface font-label-lg text-label-lg hover:bg-surface-variant hover:text-on-surface transition-all" data-path="reservasi-meja" href="#">Reservasi Meja</a><a class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary-container text-on-secondary-container font-label-lg text-label-lg hover:bg-secondary hover:text-on-secondary transition-all shadow-[0_4px_16px_-2px_rgba(59,36,24,0.06)]" href="https://wa.me/6285727434485" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span class="hidden md:inline">Order WhatsApp</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-surface py-12 lg:py-20">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Text Column (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-6 z-10">
+<!-- Overline & Live Status -->
+<div class="flex flex-wrap items-center gap-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px] text-secondary">location_on</span>
+              Ruko Metro Square Mertoyudan, Magelang
+            </span>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+              Buka Setiap Hari 09.00 - 22.00 WIB
+            </span>
+</div>
+<!-- Main Title -->
+<h1 class="font-display-lg text-display-lg text-primary tracking-tight leading-tight">
+            Tempat Nongkrong, Nugas &amp; Kulineran Favorit di Metro Square Magelang
+          </h1>
+<!-- Subtitle -->
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Sinergi kuliner artisanal khas Mertoyudan: hangatnya seduhan specialty coffee &amp; milktea boba dari Oasis berpadu dengan gurih otentik kuah ramen Yosusi. Nyaman untuk WFC, kumpul keluarga, dan ramah kantong mahasiswa.
+          </p>
+<!-- Key CTAs -->
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-secondary-container text-on-secondary-container font-label-lg text-label-lg hover:bg-secondary hover:text-on-secondary transition-all shadow-md" href="#reservasi">
+<span class="material-symbols-outlined text-[20px]">table_restaurant</span>
+<span>Reservasi Meja</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container-high text-primary font-label-lg text-label-lg hover:bg-surface-variant transition-all" href="#menu-pilihan">
+<span class="material-symbols-outlined text-[20px]">restaurant_menu</span>
+<span>Lihat Menu Favorit</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-lg bg-surface-container text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-all" href="https://wa.me/6285727434485" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px] text-secondary">chat</span>
+<span>WA 0857-2743-4485</span>
+</a>
+</div>
+<!-- Quick Stat Chips -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4">
+<div class="flex items-center gap-2.5 p-3 rounded-lg bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[22px]">star</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">4.6 / 5.0</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">500+ Ulasan Google</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-3 rounded-lg bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[22px]">wifi</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">100 Mbps</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Wi-Fi &amp; Full Colokan</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-3 rounded-lg bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[22px]">toys</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Playground</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Area Ramah Anak</span>
+</div>
+</div>
+<div class="flex items-center gap-2.5 p-3 rounded-lg bg-surface-container-low shadow-sm">
+<span class="material-symbols-outlined text-secondary text-[22px]">payments</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Mulai 15 Ribu</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Harga Terjangkau</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Visual Mosaic Column (5 Cols) -->
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-2xl overflow-hidden shadow-xl bg-surface-container-high aspect-[4/5] sm:aspect-[4/4] lg:aspect-[4/5]">
+<img class="w-full h-full object-cover" data-alt="A steaming bowl of authentic Japanese ramen with chashu, ajitsuke tamago egg, nori, alongside an iced brown sugar boba milk tea and a hot ceramic latte on a warm rustic wooden cafe table at Oasis x Yosusi Mertoyudan Magelang, natural ambient sunlight, appetizing culinary photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTV2FQvO1diw2iOQiax5Z7ktxx-obr9U5-WMC_Hibwf_UvO0Bvw6EIVEV2fPtwBYKTOE6xQJnpW6WHpMUXzTouvKSe-ZB6LmzRCbYn_yLZSPd6p4RrVu0UNP2bO_lf52wc7nYUUMPHP3m_4nQ579Pmom1SImht5cwmKATKLch9DCA_rO_3HghymqFbNvIJaS3r5aQEHP-bIMjmXr46qq2P4a2-s3ianMqzFC881HY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent"></div>
+<!-- Bottom Floating Overlay Badge -->
+<div class="absolute bottom-6 left-6 right-6 p-4 rounded-xl bg-surface-container-lowest/95 backdrop-blur-md shadow-lg flex items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container shrink-0">
+<span class="material-symbols-outlined text-[22px]">ramen_dining</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Signature Toripaitan &amp; Boba</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">100% Halal | Fresh Daily Made</span>
+</div>
+</div>
+<span class="px-3 py-1.5 rounded-lg bg-surface-container-high text-secondary font-label-md text-label-md font-bold">
+                Mulai Rp 15.000
+              </span>
+</div>
+</div>
+<!-- Top Floating Tag -->
+<div class="absolute -top-4 -right-4 hidden sm:flex items-center gap-2 px-4 py-2.5 rounded-xl bg-primary text-on-primary shadow-xl">
+<span class="material-symbols-outlined text-secondary-fixed text-[20px]">verified</span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-inverse-primary leading-none">Spesial Magelang</span>
+<span class="font-label-md text-label-md font-bold leading-none mt-1">2 Vibe dalam 1 Tempat</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TENTANG KAMI SECTION -->
+<section class="w-full bg-surface-container-low py-16 lg:py-24" id="tentang-kami">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<!-- Visual Interior Side (5 Cols) -->
+<div class="lg:col-span-5 relative order-2 lg:order-1">
+<div class="rounded-2xl overflow-hidden shadow-xl bg-surface-container aspect-[4/3] lg:aspect-[3/4]">
+<img class="w-full h-full object-cover" data-alt="Warm Japanese Scandinavian inspired cafe interior of Oasis x Yosusi Metro Square Mertoyudan Magelang, light wood long communal table with university students studying on laptops, modern rattan hanging lamps, clean minimalist aesthetic counter, soft natural window light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsgbQB5n3yp8_rONppyl6ZLDqXYhaOtFyx7Ow8rYEG0z_t7BV-oRH8r0-Cvdj0t1RQlPicam0rFeZdJ4LeXNbwVAHS4y2u5YeKwck3OfN4cLM805eMV_52Eyr7QdABoje5gcv57j6hIaPwb5zFvtFJUtSuYWrR3gXLOHvXnogH71Jdaz4HOK4sLoXxC-7NS1UwFGpcZ173y1oaCRap8iWvFhm2lFB8XVc25ulsCbw"/>
+</div>
+<div class="absolute -bottom-6 -right-4 sm:right-6 p-4 rounded-xl bg-surface-container-lowest shadow-lg max-w-xs">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[28px]">laptop_mac</span>
+<p class="font-label-md text-label-md text-on-surface">Spot favorit WFC Untidar, Akmil, dan freelancer Mertoyudan</p>
+</div>
+</div>
+</div>
+<!-- Narrative Content (7 Cols) -->
+<div class="lg:col-span-7 flex flex-col gap-6 order-1 lg:order-2">
+<div class="flex items-center gap-2">
+<span class="h-0.5 w-8 bg-secondary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">Cerita &amp; Konsep Kami</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">
+            Harmoni Kopi Santai &amp; Ramen Hangat di Koridor Mertoyudan
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Lahir dari kebutuhan ruang berkumpul yang nyaman di kawasan Ruko Metro Square Magelang, <strong>Oasis Coffee &amp; Milktea</strong> berkolaborasi dengan <strong>Yosusi Ramen</strong> menghadirkan pengalaman kuliner tanpa kompromi. Tidak perlu bingung saat satu orang ingin kopi susu kekinian, yang lain mendambakan segelas bubble tea dingin, sementara yang lainnya lapar berat ingin semangkuk ramen kuah kental panas.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Kami merancang ruang bernuansa <em>Warm Tactile Modernism</em>—memadukan kehangatan kayu natural, area meja panjang bebas gangguan dengan colokan mandiri, sudut santai sofa keluarga, hingga pojok playground yang ramah bagi buah hati Anda.
+          </p>
+<!-- 3 Value Pillars -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">soup_kitchen</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">Rasa Otentik</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kaldu simmered berjam-jam, biji kopi kurasi spesial, dan boba kenyal harian.</p>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">chair</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">Suasana Cozy</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">AC sejuk, playlist menenangkan, pencahayaan lembut, dan bebas asap rokok di indoor.</p>
+</div>
+<div class="p-4 rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-2">
+<div class="w-9 h-9 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">price_change</span>
+</div>
+<span class="font-headline-sm text-headline-sm text-primary">Ramah Dompet</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Porsi mengenyangkan mulai Rp 15.000, hemat untuk pelajar &amp; santapan keluarga.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- MENU UNGGULAN & KULINER SECTION -->
+<section class="w-full bg-surface py-16 lg:py-24" id="menu-pilihan">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-10">
+<!-- Section Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<span class="h-0.5 w-8 bg-secondary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">Daftar Pilihan Favorit</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">
+            Menu Unggulan Berkualitas dengan Harga Mahasiswa
+          </h2>
+</div>
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-high text-primary font-label-md text-label-md">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified_user</span>
+          Semua Bahan Halal, Segar &amp; Higienis
+        </div>
+</div>
+<!-- Tab Navigation Switcher -->
+<div class="flex items-center gap-2 overflow-x-auto pb-2 border-none scrollbar-none" id="menu-tabs">
+<button class="px-5 py-2.5 rounded-full font-label-lg text-label-lg bg-primary text-on-primary transition-all shadow-sm shrink-0" id="tab-ramen" onclick="switchTab('ramen')">
+          Kategori Ramen &amp; Makanan Berat
+        </button>
+<button class="px-5 py-2.5 rounded-full font-label-lg text-label-lg bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all shrink-0" id="tab-kopi" onclick="switchTab('kopi')">
+          Kategori Kopi &amp; Minuman
+        </button>
+<button class="px-5 py-2.5 rounded-full font-label-lg text-label-lg bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all shrink-0" id="tab-camilan" onclick="switchTab('camilan')">
+          Camilan &amp; Dessert
+        </button>
+<button class="px-5 py-2.5 rounded-full font-label-lg text-label-lg bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all shrink-0" id="tab-combo" onclick="switchTab('combo')">
+          Paket Hemat Combo
+        </button>
+</div>
+<!-- Tab Content Panels -->
+<!-- PANEL 1: RAMEN & MAKANAN BERAT -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="panel-ramen">
+<!-- Item 1 -->
+<div class="rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md flex flex-col group hover:shadow-xl transition-all">
+<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Japanese Toripaitan Ramen with tender sliced chashu chicken, soft boiled seasoned ajitsuke tamago egg, fresh scallions, nori seaweed, rich creamy chicken broth in black ceramic bowl, culinary close-up shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApK3rCVZm4tk9kz-Ql2NTp1U2miWWu59Ypdm1Y83JwD-1Ziae8GQWhlJY0fSclSL7fiFZopdAhGiOdFyL3rBYCge87-LyIuGxfbseUkemmw6KR7DjTqdFNLPdM2YH2ilauVQqlk9FnnPHh_jgToyS3cebjUe2aeM-vNu13CPXNJ8bn7aFLoLLR0rpTUe-IIJVAyHCbyWoX2KPAqHKSkmv9u1n-s5L6qib_yahb5NE"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold shadow-sm">Best Seller</span>
+<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-surface-container-lowest/95 backdrop-blur font-headline-sm text-headline-sm text-primary font-bold shadow-sm">Rp 28.000</span>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Yosusi Special Chashu Toripaitan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kuah kaldu ayam kental gurih khas Yosusi, mie keriting kenyal, irisan chashu lembut, telur ajitsuke setengah matang, dan nori.</p>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">local_fire_department</span> Level Pedas 0-3
+              </span>
+<a class="px-3 py-1.5 rounded-lg bg-surface-container text-primary font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis%20x%20Yosusi,%20saya%20mau%20pesan%20Yosusi%20Special%20Chashu%20Toripaitan" rel="noopener noreferrer" target="_blank">Pesan Menu</a>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md flex flex-col group hover:shadow-xl transition-all">
+<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Spicy Miso Beef Ramen with fiery red miso soup broth, thinly sliced braised beef, sweet corn kernels, spring onions, narutomaki fishcake, appetizing warm lighting in cafe Mertoyudan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA__qEQR9bFV65G32yzG6mQ_g9DJ5yfBMC4vu4Yf89eDsdr2hS3StNUACtLoQk9723pIyXPAeqSmlyMKf2D2xdwAl3WVhZ1uxul_4r4QHeGnYZV9BhErefDokDliKpbH6NOemu_cBFWSshbWHqCQuFLmZFRw96FnoMeXmgp4PVLX9nRG3moUppVrFS4ErlI-Oci0YhmWKQSwdegpA1xa7Va2TLrj1fvzgNOMyUX8tg"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm font-bold shadow-sm">Favorit Mahasiswa</span>
+<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-surface-container-lowest/95 backdrop-blur font-headline-sm text-headline-sm text-primary font-bold shadow-sm">Rp 32.000</span>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Spicy Miso Beef Ramen</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Paduan pasta miso Jepang dengan bumbu cabai aromatik, potongan daging sapi sukiyaki lembut, dan kuah hangat berani.</p>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-secondary">
+<span class="material-symbols-outlined text-[16px]">local_fire_department</span> Pedas Gurih Nendang
+              </span>
+<a class="px-3 py-1.5 rounded-lg bg-surface-container text-primary font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis%20x%20Yosusi,%20saya%20mau%20pesan%20Spicy%20Miso%20Beef%20Ramen" rel="noopener noreferrer" target="_blank">Pesan Menu</a>
+</div>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md flex flex-col group hover:shadow-xl transition-all">
+<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Crispy golden Japanese chicken katsu curry rice served with warm steaming fragrant rice, rich brown vegetable curry sauce with carrots and potatoes, modern cafe food photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9xatLOCm0C7ABNfM3FvMAhb35xCzoONJY734-hu1B0eO7fXnSw_gjmxk98Iat0TEctHFihZ1oQTAtOGyX9TB5OQquuETgA98kL6jJSOKS9Pm5cXQxqOEpzC53JLPuLWUM0ciyzyqP7FG22fV2vyjRxVLihahRkLqGVmaVZH8UsP_9oN2cgL-7OeiaS4xaap38WSq1uFuPi4YQ3nbP52ESW4Z1mXIE-sR-zcJYfBA"/>
+<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-surface-container-lowest/95 backdrop-blur font-headline-sm text-headline-sm text-primary font-bold shadow-sm">Rp 26.000</span>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Chicken Katsu Curry Rice</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Daging ayam fillet renyah dengan baluran tepung panko krispi, disiram kuah kari Jepang gurih manis kental bersama nasi putih pulen.</p>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">check_circle</span> Porsi Kenyang Siang
+              </span>
+<a class="px-3 py-1.5 rounded-lg bg-surface-container text-primary font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis%20x%20Yosusi,%20saya%20mau%20pesan%20Chicken%20Katsu%20Curry%20Rice" rel="noopener noreferrer" target="_blank">Pesan Menu</a>
+</div>
+</div>
+</div>
+<!-- Item 4 -->
+<div class="rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md flex flex-col group hover:shadow-xl transition-all">
+<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Kids friendly bento box set with golden chicken nuggets, french fries, sweet tamagoyaki egg, steamed rice shaped neatly, accompanied by mild fruit juice on a wooden cafe tray" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBld9d65h9BewI0Yesp_8KYTiv9Paq6uDVD1io4DY7zIiGUqG7DcMcu2DRLDlP3tG81_LpCoerox476t9dZ1h3UJDMdUu1ivTaOPyi7nHK9FJfDSmGsp7u3yFNGEZpn7gmSkVIGwPyvNhzNTgTYoQfjXkYgMRcdNwfP-y0hoDPGxrRxXnCajVXAQOMYlB6FCyXOraQp4_1EH2aNJPUc2mmtwxbZV9eumiHC6Xzgn4I"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold shadow-sm">Kids Friendly</span>
+<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-surface-container-lowest/95 backdrop-blur font-headline-sm text-headline-sm text-primary font-bold shadow-sm">Rp 22.000</span>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Kids Bento Set Lengkap</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Paket ramah si kecil: crispy chicken nugget, french fries renyah, tamagoyaki manis lembut, nasi porsi anak, dan mini milktea/juice non-caffeine.</p>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">child_care</span> Tidak Pedas &amp; Aman
+              </span>
+<a class="px-3 py-1.5 rounded-lg bg-surface-container text-primary font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis%20x%20Yosusi,%20saya%20mau%20pesan%20Kids%20Bento%20Set" rel="noopener noreferrer" target="_blank">Pesan Menu</a>
+</div>
+</div>
+</div>
+<!-- Item 5 -->
+<div class="rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md flex flex-col group hover:shadow-xl transition-all">
+<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Pan-seared Japanese gyoza dumplings with crispy brown bottom skin, tender vegetable and chicken filling, served with shoyu dipping sauce and chili oil on modern ceramics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQNv23RM0g0rkjZj_FdYq0FSBR6quuwFTuuwmGg0uDk9MR0Uf003SRL3wCRBwGEg_IRJZVrdwr2tOMjT1awE3KR4NJwrs64hsapbPilbuPz7VIuJdqJWwOZrHFqLegfAs5uZwhIZZb1wzgT79H8EGJ8YoSs1OY2z3aoPuETCISfYMrxujUz2zOO-WyD81_9y1_0tt4ZeM29Sdq8jXNPaiHuq1gkpCbI8QxjQy1G1w"/>
+<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-surface-container-lowest/95 backdrop-blur font-headline-sm text-headline-sm text-primary font-bold shadow-sm">Rp 16.000</span>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Gyoza Panggang Renyah (5 pcs)</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Dumpling isi daging ayam cincang dan daun kucai dengan kulit dasar garing keemasan, disajikan saus celup shoyu wijen.</p>
+</div>
+<div class="flex items-center justify-between pt-2">
+<span class="flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">favorite</span> Pas untuk Sharing
+              </span>
+<a class="px-3 py-1.5 rounded-lg bg-surface-container text-primary font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis%20x%20Yosusi,%20saya%20mau%20pesan%20Gyoza%20Panggang" rel="noopener noreferrer" target="_blank">Pesan Menu</a>
+</div>
+</div>
+</div>
+<!-- Callout Banner Box -->
+<div class="rounded-2xl p-8 bg-primary-container text-on-primary flex flex-col justify-between shadow-lg">
+<div class="flex flex-col gap-3">
+<div class="w-12 h-12 rounded-xl bg-surface/10 flex items-center justify-center text-inverse-primary">
+<span class="material-symbols-outlined text-[28px]">local_cafe</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-primary">Makan Ramen Gratis Es Teh?</span>
+<p class="font-body-sm text-body-sm text-on-primary-container">Tunjukkan Kartu Tanda Mahasiswa (KTM) aktif Untidar, Akmil, atau kampus mana saja setiap Senin - Kamis untuk promo spesial nugas!</p>
+</div>
+<a class="mt-6 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-secondary-container text-on-secondary-container font-label-lg text-label-lg hover:bg-secondary transition-all" href="https://wa.me/6285727434485">
+<span>Tanya Promo Kasir</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- PANEL 2: KOPI & MINUMAN (HIDDEN BY DEFAULT, ACCESSIBLE VIA TABS) -->
+<div class="hidden grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="panel-kopi">
+<!-- Drink 1 -->
+<div class="rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md flex flex-col group">
+<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Iced brown sugar palm sugar latte with layered fresh milk and espresso in a tall clear glass with cold condensation, rustic cafe counter ambiance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTzISLvxuVwnxwNUpB7EYEa4BbDS1ilRW2L0uInmzb9fLVEN2oL9LQ5l1NxvflaRSi8Ow-8AFSxWl8FLMxkTSwjxuMPagMay1S2boVTkwmwuQuriC-XbsVen5Rm6-RFpEdm6c1Zu-0yJST1kEK64aPjAyZ523husFZxltS0JxttBrvtirnT8QKpYvsPF1GYmwPwfbxoYrR_NKwACsq47oYPtuQb2f3_s5NEC7mt-8"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold">Kopi Signature</span>
+<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-surface-container-lowest/95 backdrop-blur font-headline-sm text-headline-sm text-primary font-bold">Rp 18.000</span>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Signature Oasis Aren Latte</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kombinasi espresso robusta-arabica blend khas Magelang dengan susu creamy dan gula aren murni beraroma pandan lembut.</p>
+</div>
+<a class="px-4 py-2 rounded-lg bg-surface-container text-primary text-center font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis,%20saya%20mau%20pesan%20Signature%20Oasis%20Aren%20Latte" rel="noopener noreferrer" target="_blank">Order via WhatsApp</a>
+</div>
+</div>
+<!-- Drink 2 -->
+<div class="rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md flex flex-col group">
+<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Tall clear glass of brown sugar boba fresh milk with tiger stripes syrup drizzles and tapioca pearls, stainless steel straw, warm sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKA8AEGDZkfV3Sg64BJTPNdg1TKfzamdr6A7Dny88NINuUSmW91gtcwmVovG6qamdvexJLwos6urtpdViLWa9jWIQ3ulO2YzEkUkm_2HzoBSpzDt3cyejAVOUOErVh_dsY-iCN4s9SQzdAonAgx-omLdpFzAnh5uJOPuksyZ35hzLJR3SetYC1H08_MPk22ABBXAFDwJWMKSitAtQj4jZm55CDc2r69TJTkSF5Hw8"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold">Milktea Top Pick</span>
+<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-surface-container-lowest/95 backdrop-blur font-headline-sm text-headline-sm text-primary font-bold">Rp 22.000</span>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Brown Sugar Boba Fresh Milk</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Boba tapioka kenyal yang dimasak perlahan dalam karamel gula aren hangat, dipadukan susu murni segar dingin yang creamy.</p>
+</div>
+<a class="px-4 py-2 rounded-lg bg-surface-container text-primary text-center font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis,%20saya%20mau%20pesan%20Brown%20Sugar%20Boba%20Fresh%20Milk" rel="noopener noreferrer" target="_blank">Order via WhatsApp</a>
+</div>
+</div>
+<!-- Drink 3 -->
+<div class="rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md flex flex-col group">
+<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Matcha Kyoto creamy latte with rich green layering and silky white milk foam, served on clean minimalist cafe tabletop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmBKoXfzvlVH4T23qHZqfVlaYJVxgkhihnst5226Osx23yx1meCQtvACkF8BkCOkj34mgSgzS6huNwG9YMtgE97wFMrKhEM40qP0YNPNYQSREHtbB1EIf-l-drAm0roViKLBNi1k49vtO8wtoexuc-DVUlESUR0UGzMyJR9HlqiG4xaX-tVIeMB7PbOQrWMq0k1VtQI6ZY_Mkzf4xmkECFNWZ-bevdkDdu6l3aMzQ"/>
+<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-surface-container-lowest/95 backdrop-blur font-headline-sm text-headline-sm text-primary font-bold">Rp 20.000</span>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Matcha Kyoto Creamy Tea</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bubuk matcha otentik asal Uji Kyoto dengan rasa umami khas dan manis pas, disajikan dingin menyegarkan.</p>
+</div>
+<a class="px-4 py-2 rounded-lg bg-surface-container text-primary text-center font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis,%20saya%20mau%20pesan%20Matcha%20Kyoto%20Creamy%20Tea" rel="noopener noreferrer" target="_blank">Order via WhatsApp</a>
+</div>
+</div>
+<!-- Drink 4 -->
+<div class="rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md flex flex-col group">
+<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Iced tropical fruit jasmine tea with real slices of orange, passionfruit, and fresh mint sprig in a tall glass with ice cubes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXul3sME3_GqVz-usAHs7nC6sGhwO_cXAWm7__rR23yOWE02ifzg-b9YxdWppl0Supe2W6ltywjPi0T0yKquOK8n6aqLFZ4KCqZsU7aqlONRTtf0mh3Vlt2PdA162f2CSTpAgMzOIGipU8W_wvZiu7XvkIh6GqBrCFJAZgkIoxcvZTo9XvQjusX8AwT8b8fkaIqvkhS-dchMKsDrDI4DwVjjQOREpBcsjUjsr1aFM"/>
+<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-surface-container-lowest/95 backdrop-blur font-headline-sm text-headline-sm text-primary font-bold">Rp 18.000</span>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Tropical Fruit Jasmine Tea</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Teh melati wangi diseduh dingin berpadu sari buah markisa, irisan lemon, dan potongan jeruk segar pelepas dahaga siang hari.</p>
+</div>
+<a class="px-4 py-2 rounded-lg bg-surface-container text-primary text-center font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis,%20saya%20mau%20pesan%20Tropical%20Fruit%20Jasmine%20Tea" rel="noopener noreferrer" target="_blank">Order via WhatsApp</a>
+</div>
+</div>
+<!-- Drink 5 -->
+<div class="rounded-2xl overflow-hidden bg-surface-container-lowest shadow-md flex flex-col group">
+<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="Hot Americano black coffee in a ceramic cup with golden crema layer, alongside coffee beans on a light wooden cafe table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnpcuRaN5jpPc-x7iyzHw7jYyU8rrR55A7Kut7jBb3ZnasuQ0DP_18MFceintsKUT24PPJcEvMfDw5HvHcLJVARBhSktlZSDh5sCea6h8VwktMRnpuFFXy1N9aTCP1JfmceqeLOjCwKR80O_nps5r92JYXSVqjZKdXlpW0-oIeNtD1CMux9AteqgW_PfpLdAjPDYCCz40Zza4ivAmp6I3tcUXwHQfKvVZuHLy-9kM"/>
+<span class="absolute bottom-3 right-3 px-3 py-1 rounded-lg bg-surface-container-lowest/95 backdrop-blur font-headline-sm text-headline-sm text-primary font-bold">Rp 15.000</span>
+</div>
+<div class="p-6 flex flex-col flex-1 justify-between gap-4">
+<div class="flex flex-col gap-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Americano / Espresso Blend</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Ekstraksi biji kopi pilihan dengan body tebal dan acidity seimbang. Pilihan tepat untuk teman fokus kerja dan nugas pagi.</p>
+</div>
+<a class="px-4 py-2 rounded-lg bg-surface-container text-primary text-center font-label-md text-label-md hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis,%20saya%20mau%20pesan%20Americano" rel="noopener noreferrer" target="_blank">Order via WhatsApp</a>
+</div>
+</div>
+</div>
+<!-- PANEL 3: CAMILAN & DESSERT (HIDDEN BY DEFAULT) -->
+<div class="hidden grid-cols-1 md:grid-cols-3 gap-6" id="panel-camilan">
+<div class="rounded-2xl p-6 bg-surface-container-lowest shadow-md flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">French Fries Truffle Herb</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Kentang goreng garing bertabur seasoning truffle dan rempah parsley harum.</p>
+</div>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold shrink-0 ml-2">Rp 16.000</span>
+</div>
+</div>
+<div class="rounded-2xl p-6 bg-surface-container-lowest shadow-md flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Japanese Toast Butter Kaya</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Roti panggang tebal empuk dengan mentega gurih dan selai srikaya wangi kelapa.</p>
+</div>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold shrink-0 ml-2">Rp 18.000</span>
+</div>
+</div>
+<div class="rounded-2xl p-6 bg-surface-container-lowest shadow-md flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">Crispy Chicken Skin Shio</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Kulit ayam renyah tanpa minyak berlebih dengan cocolan saus pedas manis.</p>
+</div>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold shrink-0 ml-2">Rp 15.000</span>
+</div>
+</div>
+</div>
+<!-- PANEL 4: PAKET HEMAT COMBO (HIDDEN BY DEFAULT) -->
+<div class="hidden grid-cols-1 md:grid-cols-2 gap-6" id="panel-combo">
+<div class="rounded-2xl p-6 bg-surface-container-lowest shadow-md border-l-4 border-secondary-container flex flex-col justify-between gap-4">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-primary">Combo Nugas Mahasiswa</h3>
+<span class="font-headline-md text-headline-md text-secondary font-bold">Rp 32.000</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">1x Toripaitan Ramen / Katsu Rice + 1x Iced Tea Jasmine / Americano. Lebih hemat Rp 10.000!</p>
+</div>
+<a class="px-4 py-2 rounded-lg bg-secondary-container text-on-secondary-container text-center font-label-md text-label-md" href="https://wa.me/6285727434485?text=Halo,%20saya%20mau%20pesan%20Combo%20Nugas%20Mahasiswa">Pesan Combo Mahasiswa</a>
+</div>
+<div class="rounded-2xl p-6 bg-surface-container-lowest shadow-md border-l-4 border-secondary-container flex flex-col justify-between gap-4">
+<div>
+<div class="flex justify-between items-start">
+<h3 class="font-headline-sm text-headline-sm text-primary">Combo Nongkrong Berdua</h3>
+<span class="font-headline-md text-headline-md text-secondary font-bold">Rp 65.000</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">2x Main Course (Ramen/Katsu) + 2x Minuman Spesial (Aren Latte / Brown Sugar Boba) + 1x Gyoza Share.</p>
+</div>
+<a class="px-4 py-2 rounded-lg bg-secondary-container text-on-secondary-container text-center font-label-md text-label-md" href="https://wa.me/6285727434485?text=Halo,%20saya%20mau%20pesan%20Combo%20Nongkrong%20Berdua">Pesan Combo Nongkrong</a>
+</div>
+</div>
+</div>
+</section>
+<!-- FASILITAS & KEUNGGULAN KAFE -->
+<section class="w-full bg-surface-container-low py-16 lg:py-24" id="fasilitas">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-12">
+<!-- Header -->
+<div class="text-center max-w-3xl mx-auto flex flex-col gap-3">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">Kenyamanan Tanpa Kompromi</span>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">
+          Fasilitas Komplit untuk Nugas, Kencan, Maupun Kumpul Keluarga
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Semua detail ruangan kami rancang agar Anda betah berlama-lama tanpa khawatir kehabisan baterai gawai ataupun si kecil bosan.
+        </p>
+</div>
+<!-- Feature Bento Grid (4 Columns) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Amenity 1 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-4 hover:-translate-y-1 transition-all">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">deck</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<h3 class="font-headline-sm text-headline-sm text-primary">Area Duduk Fleksibel</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Tersedia ruangan Indoor AC sejuk non-smoking, sofa empuk keluarga, meja bar personal, serta outdoor terrace nyaman untuk smoking area.
+            </p>
+</div>
+<span class="mt-auto inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">check</span> Kapasitas 80+ Kursi
+          </span>
+</div>
+<!-- Amenity 2 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-4 hover:-translate-y-1 transition-all">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">speed</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<h3 class="font-headline-sm text-headline-sm text-primary">Fasilitas WFC &amp; Nugas</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Koneksi internet dedicated Wi-Fi 100 Mbps stabil untuk meeting Zoom lancar, serta colokan listrik stopkontak tersedia di hampir semua meja.
+            </p>
+</div>
+<span class="mt-auto inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">power</span> 1 Meja 2 Colokan
+          </span>
+</div>
+<!-- Amenity 3 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-4 hover:-translate-y-1 transition-all">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">escalator_warning</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<h3 class="font-headline-sm text-headline-sm text-primary">Kid &amp; Family Friendly</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Mini playground bersih dengan alas busa lembut, aneka mainan edukasi, kursi bayi (baby chair), dan menu bento tanpa bumbu pedas.
+            </p>
+</div>
+<span class="mt-auto inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">favorite</span> Aman untuk Balita
+          </span>
+</div>
+<!-- Amenity 4 -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-4 hover:-translate-y-1 transition-all">
+<div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[28px]">mosque</span>
+</div>
+<div class="flex flex-col gap-1.5">
+<h3 class="font-headline-sm text-headline-sm text-primary">Kebersihan &amp; Ibadah</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Mushola ber-AC yang wangi dan bersih lengkap dengan mukena/sarung terawat, toilet higienis terpisah, serta wastafel cuci tangan mudah diakses.
+            </p>
+</div>
+<span class="mt-auto inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-secondary">cleaning_services</span> Bersih &amp; Wangi
+          </span>
+</div>
+</div>
+</div>
+</section>
+<!-- OPERASIONAL, LOKASI & MAPS SECTION -->
+<section class="w-full bg-surface py-16 lg:py-24" id="lokasi">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Info Card (6 Cols) -->
+<div class="lg:col-span-6 rounded-2xl bg-surface-container-lowest p-8 lg:p-10 shadow-md flex flex-col justify-between gap-8">
+<div class="flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">Lokasi Strategis</span>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Kunjungi Kami di Metro Square</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Terletak di jalur utama Mertoyudan Magelang, bersebelahan dengan deretan bisnis Metro Square, hanya 3 menit dari Artos Mall dan dekat dengan area kampus.
+              </p>
+</div>
+<!-- Detail List -->
+<div class="flex flex-col gap-4">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">pin_drop</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Alamat Lengkap</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Ruko Metro Square, Jl. Jenderal Bambang Sugeng No. 4a, Mertoyudan, Magelang, Jawa Tengah 56172</span>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">schedule</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Jam Operasional</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Buka Setiap Hari (Senin - Minggu): <strong>09.00 - 22.00 WIB</strong> (Last order 21.30)</span>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">local_parking</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Area Parkir Luas</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Kapasitas mobil &amp; motor sangat lega di pelataran ruko Metro Square dengan keamanan juru parkir sigap.</span>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-lg bg-surface-container flex items-center justify-center text-secondary shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[22px]">contactless</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Metode Pembayaran</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">QRIS (GoPay, OVO, ShopeePay, Dana, BCA), Debit Card, Kartu Kredit &amp; NFC Contactless.</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-4 pt-4">
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-secondary-container text-on-secondary-container font-label-lg text-label-lg hover:bg-secondary hover:text-on-secondary transition-all shadow-md" href="https://maps.google.com/?q=Ruko+Metro+Square+Mertoyudan+Magelang" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">directions</span>
+<span>Buka Petunjuk Arah di Google Maps</span>
+</a>
+</div>
+</div>
+<!-- Interactive Map Visual Card (6 Cols) -->
+<div class="lg:col-span-6 rounded-2xl overflow-hidden shadow-md bg-surface-container flex flex-col relative min-h-[380px] lg:min-h-full">
+<div class="w-full h-full min-h-[360px] bg-cover bg-center relative" data-location="Ruko Metro Square Mertoyudan Magelang Jawa Tengah" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAecLN14snvysh896zkyKw9J9zK4I33X34XvF2s0o6Q2JXAxAAuZczSIoq-ptmZNGPL66nu2iJ8mVB6x_wHA7g6PxDPDSsbmbIQVnE-cOuWz5kSoBzHjKsJoog1m0EEo_ZPm87EmF_wlNEae-w4BItGNBT9kTALzjQLtb09LsgUHSN0ZMn5d_kZVAMQU8GNSylZFGKB_QOdnSTVEtHtb5BTE9YEQZG0IhodsVm1ygM')">
+<!-- Simulated Map Pin Overlay -->
+<div class="absolute inset-0 bg-primary/20 backdrop-blur-[1px] flex items-center justify-center">
+<div class="p-6 rounded-2xl bg-surface-container-lowest/95 backdrop-blur-md shadow-2xl max-w-sm mx-4 flex flex-col gap-3 text-center items-center">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center animate-bounce shadow-md">
+<span class="material-symbols-outlined text-[26px]">restaurant</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary">Oasis x Yosusi Ramen</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ruko Metro Square No. 4a, Mertoyudan</span>
+</div>
+<div class="flex items-center gap-1 text-secondary font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span>4.6 / 5.0 (520+ Reviews Google)</span>
+</div>
+<a class="w-full py-2.5 px-4 rounded-lg bg-primary text-on-primary font-label-md text-label-md hover:bg-primary-container transition-all" href="https://maps.google.com/?q=Ruko+Metro+Square+Mertoyudan+Magelang" rel="noopener noreferrer" target="_blank">
+                  Lihat Rute Perjalanan
+                </a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ULASAN & TESTIMONI PELANGGAN SECTION -->
+<section class="w-full bg-surface-container-low py-16 lg:py-24" id="ulasan">
+<div class="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-12">
+<!-- Section Heading -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">Ulasan Pengunjung</span>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Kata Mereka yang Sudah Nongkrong &amp; Kulineran</h2>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-xl bg-surface-container-lowest shadow-sm">
+<span class="font-display-lg text-headline-lg text-primary font-extrabold">4.6</span>
+<div class="flex flex-col">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star</span>
+<span class="material-symbols-outlined text-[18px]">star_half</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Berdasarkan 520+ Review Asli Google</span>
+</div>
+</div>
+</div>
+<!-- Testimonial Cards Mosaic (3 Cards) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Testi 1: Mahasiswa -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Mahasiswa</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              “Tempat nugas paling pewe di Mertoyudan! Wi-fi nya stabil banget buat download materi skripsi, colokan banyak di tiap meja, dan ramennya enak murah banget buat kantong mahasiswa Untidar.”
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary">RA</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Rizky Ananda</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Mahasiswa Universitas Tidar</span>
+</div>
+</div>
+</div>
+<!-- Testi 2: Keluarga -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Keluarga</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              “Suka banget bawa anak-anak ke sini pas weekend karena ada playground kecilnya yang aman dan menu kids-friendly. Makanannya enak, minumannya seger, dan parkirnya luas di Metro Square.”
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary">SN</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Siti Nurhaliza</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Ibu Rumah Tangga, Mertoyudan</span>
+</div>
+</div>
+</div>
+<!-- Testi 3: WFC Remote Worker -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Remote Worker</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface italic">
+              “Kopi Oasis juara, taste kopinya balance dan boba milk tea-nya creamy pas. Suasana tenang pas siang hari buat Zoom meeting. Pas lapar langsung pesan ramen panas tanpa harus pindah tempat.”
+            </p>
+</div>
+<div class="flex items-center gap-3 pt-2">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center font-bold text-primary">DP</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-bold text-primary">Dimas Prasetyo</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Product Designer &amp; Freelancer</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- FORMULIR RESERVASI & KONTAK CEPAT SECTION -->
+<section class="w-full bg-surface py-16 lg:py-24" id="reservasi">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Form Reservation Column (7 Cols) -->
+<div class="lg:col-span-7 rounded-2xl bg-surface-container-lowest p-8 lg:p-10 shadow-xl flex flex-col gap-6">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2">
+<span class="h-0.5 w-8 bg-secondary-container"></span>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-bold">Booking Praktis</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary tracking-tight">Formulir Reservasi Meja</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Hindari antre saat jam makan malam dan amankan spot favorit Anda untuk nugas atau acara keluarga bersama tim Oasis x Yosusi.
+            </p>
+</div>
+<form class="flex flex-col gap-5" onsubmit="handleReservation(event)">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Nama -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-bold" for="res-name">Nama Lengkap</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-primary placeholder-on-surface-variant/50 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary transition-all font-body-sm text-body-sm" id="res-name" placeholder="Contoh: Budi Santoso" required="" type="text"/>
+</div>
+<!-- Nomor WhatsApp -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-bold" for="res-phone">Nomor WhatsApp Aktif</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-primary placeholder-on-surface-variant/50 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary transition-all font-body-sm text-body-sm" id="res-phone" placeholder="Contoh: 081234567890" required="" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<!-- Tanggal & Jam -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-bold" for="res-datetime">Tanggal &amp; Waktu Kunjungan</label>
+<input class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-primary focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary transition-all font-body-sm text-body-sm" id="res-datetime" required="" type="datetime-local"/>
+</div>
+<!-- Jumlah Orang -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-bold" for="res-pax">Jumlah Tamu</label>
+<select class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-primary focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary transition-all font-body-sm text-body-sm" id="res-pax">
+<option value="1-4 Orang">1 - 4 Orang (Santai / Nugas)</option>
+<option value="5-10 Orang">5 - 10 Orang (Keluarga / Teman)</option>
+<option value="Rombongan 10+ Orang">Rombongan 10+ Orang (Acara Komunitas)</option>
+</select>
+</div>
+</div>
+<!-- Pilihan Area -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-bold">Pilihan Ruangan / Area Favorit</label>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+<label class="flex items-center gap-2 p-3 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container">
+<input checked="" class="accent-secondary" name="area" type="radio" value="Indoor AC"/>
+<span class="font-label-sm text-label-sm text-primary">Indoor AC</span>
+</label>
+<label class="flex items-center gap-2 p-3 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container">
+<input class="accent-secondary" name="area" type="radio" value="Area WFC"/>
+<span class="font-label-sm text-label-sm text-primary">Meja WFC</span>
+</label>
+<label class="flex items-center gap-2 p-3 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container">
+<input class="accent-secondary" name="area" type="radio" value="Playground Anak"/>
+<span class="font-label-sm text-label-sm text-primary">Dekat Playground</span>
+</label>
+<label class="flex items-center gap-2 p-3 rounded-lg bg-surface-container-low cursor-pointer hover:bg-surface-container">
+<input class="accent-secondary" name="area" type="radio" value="Outdoor Smoking"/>
+<span class="font-label-sm text-label-sm text-primary">Outdoor</span>
+</label>
+</div>
+</div>
+<!-- Catatan Khusus -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-primary font-bold" for="res-notes">Catatan Khusus (Opsional)</label>
+<textarea class="w-full px-4 py-3 rounded-lg bg-surface-container-low text-primary placeholder-on-surface-variant/50 focus:outline-none focus:bg-surface-container-lowest focus:ring-2 focus:ring-secondary transition-all font-body-sm text-body-sm" id="res-notes" placeholder="Contoh: Butuh 1 baby chair / butuh colokan charger banyak untuk kelompok tugas" rows="2"></textarea>
+</div>
+<!-- Submit Button -->
+<button class="w-full py-4 rounded-lg bg-secondary-container text-on-secondary-container font-label-lg text-label-lg font-bold hover:bg-secondary hover:text-on-secondary transition-all shadow-md flex items-center justify-center gap-2 mt-2" type="submit">
+<span class="material-symbols-outlined text-[20px]">send</span>
+<span>Kirim Reservasi ke Meja Kasir via WhatsApp</span>
+</button>
+</form>
+</div>
+<!-- Quick Contacts & Info Column (5 Cols) -->
+<div class="lg:col-span-5 flex flex-col gap-6">
+<!-- WhatsApp Quick Direct Card -->
+<div class="p-8 rounded-2xl bg-primary text-on-primary shadow-xl flex flex-col gap-6">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px]">chat</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-primary">Layanan Antar &amp; Pesan Cepat</span>
+<span class="font-label-sm text-label-sm text-inverse-primary">Respon Cepat Tim Kasir</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-inverse-on-surface">
+              Mau take-away tanpa antre atau order dalam jumlah banyak untuk acara kantor/kampus? Hubungi tim kami langsung melalui sambungan resmi WhatsApp.
+            </p>
+<div class="flex flex-col gap-2 p-4 rounded-xl bg-surface/10">
+<span class="font-label-sm text-label-sm text-inverse-primary">Nomor Hotline Resmi:</span>
+<a class="font-headline-md text-headline-md text-secondary-fixed hover:underline font-bold" href="https://wa.me/6285727434485" rel="noopener noreferrer" target="_blank">
+                0857-2743-4485
+              </a>
+<span class="font-label-sm text-label-sm text-inverse-on-surface/70">Tersedia Setiap Hari: 09.00 – 22.00 WIB</span>
+</div>
+<a class="w-full py-3.5 px-4 rounded-lg bg-secondary-fixed text-on-secondary-fixed text-center font-label-lg text-label-lg font-bold hover:bg-secondary-fixed-dim transition-all" href="https://wa.me/6285727434485?text=Halo%20Oasis%20x%20Yosusi,%20saya%20mau%20pesan%20menu%20hari%20ini" rel="noopener noreferrer" target="_blank">
+              Chat WhatsApp Sekarang
+            </a>
+</div>
+<!-- FAQ Micro Box -->
+<div class="p-6 rounded-2xl bg-surface-container-lowest shadow-md flex flex-col gap-4">
+<span class="font-headline-sm text-headline-sm text-primary">Pertanyaan Umum (FAQ)</span>
+<div class="flex flex-col gap-3 font-body-sm text-body-sm text-on-surface-variant">
+<div>
+<strong class="text-primary block font-bold">Apakah menu dijamin 100% Halal?</strong>
+                Ya, seluruh menu makanan Yosusi Ramen dan racikan minuman Oasis menggunakan bahan halal tanpa alkohol/mirin dan tanpa kandungan pork.
+              </div>
+<div>
+<strong class="text-primary block font-bold">Apakah ada minimum order untuk reservasi?</strong>
+                Tidak ada minimum order untuk reservasi reguler di bawah 10 orang. Cukup pesan menu favorit saat Anda tiba!
+              </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- INLINE JAVASCRIPT FOR MICRO-INTERACTIONS -->
+<script>
+    function switchTab(tabKey) {
+      const tabs = ['ramen', 'kopi', 'camilan', 'combo'];
+      
+      tabs.forEach(function(key) {
+        const panel = document.getElementById('panel-' + key);
+        const tabBtn = document.getElementById('tab-' + key);
+        
+        if (panel && tabBtn) {
+          if (key === tabKey) {
+            panel.classList.remove('hidden');
+            tabBtn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+            tabBtn.classList.add('bg-primary', 'text-on-primary', 'shadow-sm');
+          } else {
+            panel.classList.add('hidden');
+            tabBtn.classList.remove('bg-primary', 'text-on-primary', 'shadow-sm');
+            tabBtn.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+          }
+        }
+      });
+    }
+
+    function handleReservation(event) {
+      event.preventDefault();
+      const name = document.getElementById('res-name').value;
+      const phone = document.getElementById('res-phone').value;
+      const datetime = document.getElementById('res-datetime').value;
+      const pax = document.getElementById('res-pax').value;
+      const areaEl = document.querySelector('input[name="area"]:checked');
+      const area = areaEl ? areaEl.value : 'Indoor';
+      const notes = document.getElementById('res-notes').value || '-';
+
+      const message = `Halo Kasir Oasis x Yosusi Metro Square,%0ASaya ingin melakukan reservasi meja:%0A%0A- Nama: ${encodeURIComponent(name)}%0A- No WhatsApp: ${encodeURIComponent(phone)}%0A- Waktu Kunjungan: ${encodeURIComponent(datetime)}%0A- Jumlah Tamu: ${encodeURIComponent(pax)}%0A- Pilihan Area: ${encodeURIComponent(area)}%0A- Catatan: ${encodeURIComponent(notes)}%0A%0AMohon konfirmasi ketersediaan meja. Terima kasih!`;
+
+      window.open(`https://wa.me/6285727434485?text=${message}`, '_blank');
+    }
+  </script>
+</div></main><aside class="fixed bottom-6 right-6 z-40"><a class="group flex items-center gap-3 px-4 py-3 rounded-full bg-primary text-on-primary shadow-[0_14px_32px_-6px_rgba(45,49,57,0.16)] hover:bg-primary-container transition-all" href="https://wa.me/6285727434485" rel="noopener noreferrer" target="_blank"><span class="relative flex h-3 w-3"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-fixed opacity-75"></span><span class="relative inline-flex rounded-full h-3 w-3 bg-secondary-container"></span></span><span class="material-symbols-outlined text-[24px]">forum</span><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-inverse-primary">Chat &amp; Reservasi</span><span class="font-label-lg text-label-lg font-bold">0857-2743-4485</span></div></a></aside><footer class="w-full bg-surface-container-low mt-16 pt-16 pb-12 shadow-[0_-1px_8px_rgba(59,36,24,0.04)]"><div class="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10"><div class="flex flex-col gap-4"><div class="flex items-center gap-3"><img alt="Oasis x Yosusi Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmF7tQPbAHqFc6K156i_QTjH0v8ACyDniWjA8C4Hljat4sxKfVsArs-iyTGgSQPq48Nknt8-qMJb1TlNyvMF5vig8d5Zsj7yvIuznT0fpEmFJ4yFE9Y-Hm1OaffSBQlMTxH3TDAwZLQLHfJh5bfihnsXVlsD_OdtrYzO3fFI9IfojikxwF6zcKNrPt83rQCFpkW15g66Ov6kIqpY7S7DQMoUqIPn-ewFxBl9NlhaI"/><span class="font-headline-sm text-headline-sm text-primary">Oasis x Yosusi</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Sinergi kuliner artisanal antara racikan kopi &amp; specialty milktea kontemporer bersama kelezatan otentik mie ramen Jepang dalam kehangatan nongkrong khas Magelang.</p><div class="flex items-center gap-2 text-on-surface-variant font-label-md text-label-md"><span class="material-symbols-outlined text-[18px] text-secondary">schedule</span><span>Setiap Hari: 09.00 - 22.00 WIB</span></div></div><div class="flex flex-col gap-3"><span class="font-headline-sm text-headline-sm text-primary">Kunjungi Resto</span><p class="font-body-sm text-body-sm text-on-surface-variant">Ruko Metro Square, Jl. Jenderal Bambang Sugeng No. 4a, Mertoyudan, Magelang, Jawa Tengah 56172</p><a class="inline-flex items-center gap-2 text-secondary font-label-lg text-label-lg hover:underline mt-1" href="https://maps.google.com" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">pin_drop</span><span>Petunjuk Arah Google Maps</span></a><a class="inline-flex items-center gap-2 text-on-surface-variant font-label-md text-label-md hover:text-on-surface mt-1" href="https://instagram.com" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">photo_camera</span><span>@oasisxyosusi.magelang</span></a></div><div class="flex flex-col gap-3"><span class="font-headline-sm text-headline-sm text-primary">Layanan &amp; Kontak</span><p class="font-body-sm text-body-sm text-on-surface-variant">Reservasi meja WFC, kumpul komunitas, arisan keluarga, hingga pesanan cepat antar via WhatsApp.</p><div class="flex flex-col gap-1"><span class="font-label-sm text-label-sm text-on-surface-variant">Hotline WhatsApp Reservasi:</span><a class="font-headline-sm text-headline-sm text-primary hover:text-secondary-container transition-colors" href="https://wa.me/6285727434485" rel="noopener noreferrer" target="_blank">0857-2743-4485</a></div><div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm mt-1"><span class="material-symbols-outlined text-[16px]">wifi</span><span>Wi-Fi Cepat &amp; Banyak Colokan Listrik</span></div></div><div class="flex flex-col gap-4"><span class="font-headline-sm text-headline-sm text-primary">Metode Pembayaran</span><p class="font-body-sm text-body-sm text-on-surface-variant">Menerima transaksi non-tunai bebas repot untuk kenyamanan Anda.</p><div class="flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md">QRIS All Payment</span><span class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md">Kartu Kredit</span><span class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md">Debit Card</span><span class="px-3 py-1.5 rounded-lg bg-surface-container-highest text-on-surface font-label-md text-label-md">Contactless NFC</span></div></div></div><div class="max-w-7xl mx-auto px-6 lg:px-12 mt-12 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-label-md text-label-md text-on-surface-variant"><p>© 2025 Oasis Coffee &amp; Milktea x Yosusi Ramen Metro Square Mertoyudan. Seluruh hak cipta dilindungi.</p><div class="flex gap-6"><a class="hover:text-on-surface transition-colors" href="#">Syarat &amp; Ketentuan</a><a class="hover:text-on-surface transition-colors" href="#">Kebijakan Privasi</a></div></div></footer></body></html>
