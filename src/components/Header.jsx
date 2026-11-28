@@ -1,11 +1,15 @@
 import { useEffect, useState } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 import Icon from './Icon'
 import { IMG, NAV_LINKS, waLink } from '../data'
 
 export default function Header() {
   const [active, setActive] = useState('tentang-kami')
+  const location = useLocation()
+  const isHome = location.pathname === '/'
 
   useEffect(() => {
+    if (!isHome) return
     const ids = NAV_LINKS.map((l) => l.path)
     const observer = new IntersectionObserver(
       (entries) => {
@@ -20,7 +24,7 @@ export default function Header() {
       if (el) observer.observe(el)
     })
     return () => observer.disconnect()
-  }, [])
+  }, [isHome])
 
   const baseNav =
     'font-label-lg text-label-lg transition-colors rounded-lg px-3 py-1.5'
@@ -31,11 +35,13 @@ export default function Header() {
     <header className="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(59,36,24,0.06)]">
       <div className="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-4">
         <div className="flex items-center gap-4 shrink-0">
-          <img
-            alt="Oasis x Yosusi Logo"
-            className="h-8 w-auto object-contain"
-            src={IMG.logo}
-          />
+          <Link to="/">
+            <img
+              alt="Oasis x Yosusi Logo"
+              className="h-8 w-auto object-contain"
+              src={IMG.logo}
+            />
+          </Link>
           <div className="flex flex-col">
             <span className="font-headline-sm text-headline-sm text-primary tracking-tight">
               Oasis x Yosusi
@@ -54,24 +60,28 @@ export default function Header() {
 
         <nav className="hidden lg:flex items-center gap-6">
           {NAV_LINKS.map((link) => (
-            <a
+            <Link
               key={link.path}
-              href={`#${link.path}`}
-              aria-current={active === link.path ? 'page' : undefined}
-              className={`${baseNav} ${active === link.path ? activeNav : idleNav}`}
+              to={`/#${link.path}`}
+              aria-current={
+                isHome && active === link.path ? 'page' : undefined
+              }
+              className={`${baseNav} ${
+                isHome && active === link.path ? activeNav : idleNav
+              }`}
             >
               {link.label}
-            </a>
+            </Link>
           ))}
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">
-          <a
+          <Link
             className="hidden sm:inline-flex items-center px-4 py-2 rounded-lg bg-surface-container-high text-on-surface font-label-lg text-label-lg hover:bg-surface-variant hover:text-on-surface transition-all"
-            href="#reservasi"
+            to="/reservasi"
           >
             Reservasi Meja
-          </a>
+          </Link>
           <a
             className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary-container text-on-secondary-container font-label-lg text-label-lg hover:bg-secondary hover:text-on-secondary transition-all shadow-[0_4px_16px_-2px_rgba(59,36,24,0.06)]"
             href={waLink()}

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import Icon from './Icon'
 import { FAQS, WA_DISPLAY, waLink } from '../data'
 
@@ -55,6 +56,13 @@ export default function Reservation() {
                 Hindari antre saat jam makan malam dan amankan spot favorit Anda
                 untuk nugas atau acara keluarga bersama tim Oasis x Yosusi.
               </p>
+              <Link
+                className="inline-flex items-center gap-1 self-start font-label-md text-label-md text-secondary hover:underline"
+                to="/reservasi"
+              >
+                Buka formulir reservasi lengkap &amp; paket rombongan
+                <Icon name="arrow_forward" className="text-[16px]" />
+              </Link>
             </div>
 
             <form

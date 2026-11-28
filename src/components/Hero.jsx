@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import Icon from './Icon'
 import { IMG, STATS, WA_DISPLAY, waLink } from '../data'
 
@@ -31,13 +32,13 @@ export default function Hero() {
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">
-              <a
+              <Link
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-secondary-container text-on-secondary-container font-label-lg text-label-lg hover:bg-secondary hover:text-on-secondary transition-all shadow-md"
-                href="#reservasi"
+                to="/reservasi"
               >
                 <Icon name="table_restaurant" className="text-[20px]" />
                 <span>Reservasi Meja</span>
-              </a>
+              </Link>
               <a
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-lg bg-surface-container-high text-primary font-label-lg text-label-lg hover:bg-surface-variant transition-all"
                 href="#menu-pilihan"

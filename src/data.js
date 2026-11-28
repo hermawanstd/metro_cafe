@@ -280,3 +280,161 @@ export const FAQS = [
     a: 'Tidak ada minimum order untuk reservasi reguler di bawah 10 orang. Cukup pesan menu favorit saat Anda tiba!',
   },
 ]
+
+/* ===================== RESERVASI MEJA PAGE DATA ===================== */
+
+export const RESERVATION_HIGHLIGHTS = [
+  {
+    icon: 'payments',
+    iconClass: 'bg-tertiary-fixed text-on-tertiary-fixed',
+    title: 'Gratis Booking Reguler',
+    desc: 'Tanpa DP untuk kunjungan meja standar. Cukup konfirmasi jadwal kedatangan Anda.',
+  },
+  {
+    icon: 'bolt',
+    iconClass: 'bg-secondary-fixed text-on-secondary-fixed',
+    title: 'Konfirmasi Cepat WhatsApp',
+    desc: 'Pemberitahuan instan dari admin kami dalam waktu < 5 menit setelah formulir dikirim.',
+  },
+  {
+    icon: 'chair',
+    iconClass: 'bg-primary-fixed text-on-primary-fixed',
+    title: 'Bebas Pilih Fasilitas Spot',
+    desc: 'Tersedia colokan dekat meja, ruang AC sejuk, hingga area dekat playground anak.',
+  },
+]
+
+export const ZONES = [
+  {
+    name: 'Zona WFC & Nugas',
+    icon: 'laptop_mac',
+    badge: 'Wi-Fi 100 Mbps',
+    badgeClass: 'bg-primary text-on-primary',
+    desc: 'Meja panjang kayu solid, stopkontak listrik ganda di setiap posisi duduk, dan koneksi Wi-Fi 100 Mbps stabil.',
+    img: 'https://lh3.googleusercontent.com/aida/ALJJyrBX-TK9Un18V7C9PsNCtfbVeNKY64YshtI_SrN9IFt5NnFYbINRwUVrZoyDGn9qkgNnlpGAt1CcJyjq0-2S5IUMAb0cNKS6raLKnFwyQI-IzxizqgzotMj1h_TW5D97MTbYjV0yRjQzqDsojOfh095S-A6cjjJBqjaitGnlaUOZ8ZMvaL1n3Mv0GgOV5cXhblbWw8VkEpoILJrmZj5XcHicrOBfFFeqpFFYbC8-BPGj',
+    alt: 'Zona WFC dan Nugas Oasis x Yosusi',
+  },
+  {
+    name: 'Family & Playground',
+    icon: 'family_restroom',
+    badge: 'Ramah Keluarga',
+    badgeClass: 'bg-secondary-container text-on-secondary-container',
+    desc: 'Posisi meja bundar luas di dekat playground balita yang aman terpantau, cocok untuk makan bersama keluarga.',
+    img: 'https://lh3.googleusercontent.com/aida/ALJJyrAiRBCuwby_3X4qjImArq6iJfuKbicEEcBHO0wwIDMHxvjYb0LjOsPUckizlyIrSImpTD_Oq4oZfhlg9ydwHuPcZB2ci_I2ygt2C-25kTA-Th6aVcKASKxbQcImgmLsMqErcZCis1463ykMKjbnquz45XR9SPeFah9neCnUe9mp_50OEZ4PWJC2nVkgykJ5SYyTfESsgyDuXTPP9hdH8fQi44d7r4tw9x2QUnFUuWQ',
+    alt: 'Zona Family dan Playground',
+  },
+  {
+    name: 'Sofa Santai & Casual',
+    icon: 'weekend',
+    badge: 'Full AC Sejuk',
+    badgeClass: 'bg-tertiary-fixed text-on-tertiary-fixed',
+    desc: 'Deretan sofa bantalan empuk di ruang berpendingin udara, pilihan pas untuk nongkrong santai dan ngobrol lama.',
+    img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuC5Bf91uhlawGzKvVHdw0pejl43iuPA9MmHertOTxRSFzFv2rX7L2LBuRaIvvFzQTMFV039H666d5FOSOjbqy-II0--cWUz0_Vor4nfk1ifGs7EFJ5wtXp5j1J8g7_Hu7JbAnzupBGEdcrLnDyGH3TCaU0Taer1lXu2iv1U917nt5CE37MKGK6dUv9fIbV_gw-5pRzf2Tcx1I-h8L0lAWwD2c4mCO_5AbLnB9uwF3U',
+    alt: 'Sofa santai di ruang ber-AC',
+  },
+  {
+    name: 'Outdoor Terrace',
+    icon: 'deck',
+    badge: 'Smoking / Vape OK',
+    badgeClass: 'bg-surface-container-highest text-on-surface',
+    desc: 'Balkon teras beratap terbuka dengan sirkulasi udara segar, ramah untuk area merokok maupun pengguna vape.',
+    img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuC2t_b4VCnaTRpO4XmVU8HKLyYpOHo-A0E7SzonccM3SvEtdMPjjekiAT7UIM7d6WRyg4gkT94BbU41V1g3Ajbzzem_04uYqdforVcL2wYc97zAgMN-LvLcavWC-6Q7T4igoQbADe5Wibu8iETeOH_an7xfHIu7MYzRdbg05GCUmHjVI7DuMPNbZsP7kd5NVCEmOL0RPWDxq1n97RQX9ijku8qS3scQhH563macB-k',
+    alt: 'Outdoor terrace dengan string lights',
+  },
+]
+
+export const SESSION_TIMES = [
+  'Pagi (09.00 - 11.30 WIB)',
+  'Siang (11.30 - 15.00 WIB)',
+  'Sore (15.00 - 18.00 WIB)',
+  'Malam (18.00 - 21.30 WIB)',
+]
+
+export const PAX_OPTIONS = [
+  { value: '1-2 Pax (Solo/Pasangan)', title: '1-2 Pax', sub: 'Solo/Pasangan' },
+  { value: '3-5 Pax (Teman/Keluarga Inti)', title: '3-5 Pax', sub: 'Teman/Keluarga' },
+  { value: '6-10 Pax (Arisan/Rapat Kerja)', title: '6-10 Pax', sub: 'Arisan/Rapat' },
+  { value: '>10 Pax (Gathering/Ultah)', title: '>10 Pax', sub: 'Gathering/Ultah' },
+]
+
+export const PURPOSES = [
+  'Kulineran/Nongkrong',
+  'Nugas/Skripsi/WFC',
+  'Ulang Tahun/Selebrasi',
+  'Arisan/Rapat Komunitas',
+]
+
+export const EXTRA_FACILITIES = [
+  'Butuh Kursi Bayi',
+  'Colokan Tambahan',
+  'Pre-order Menu',
+  'Bawa Cake Ultah Sendiri',
+]
+
+export const RESERVATION_RULES = [
+  'Toleransi keterlambatan 15 menit dari jadwal yang disepakati.',
+  'Reschedule / Cancel tanpa denda maksimal H-1 jam sebelum kedatangan.',
+  '100% Halal Ingredients untuk seluruh menu ramen, kopi, dan milktea.',
+  'Fasilitas Parkir Luas tersedia di kawasan Ruko Metro Square.',
+]
+
+export const GROUP_PACKAGES = [
+  {
+    name: 'Paket Nugas Produktif',
+    price: 'Rp 35.000',
+    min: 'Min. 4 Orang',
+    icon: 'laptop_chromebook',
+    features: [
+      '1 Signature Coffee / Milktea',
+      '1 Snack Sharing Platter',
+      'Prioritas Meja Colokan + Wi-Fi 100 Mbps',
+    ],
+    featured: false,
+    waText: 'Paket Nugas Produktif (Rp 35.000/pax)',
+  },
+  {
+    name: 'Family Joy & Kids Bento',
+    price: 'Rp 48.000',
+    min: 'Min. 5 Orang',
+    featuredLabel: 'Favorit Keluarga',
+    features: [
+      'Pilihan Ramen Dewasa & Kids Bento',
+      'Minuman Segar / Milktea untuk Semua',
+      'Meja Bundar Dekat Playground Anak',
+    ],
+    featured: true,
+    waText: 'Family Joy & Kids Bento (Rp 48.000/pax)',
+  },
+  {
+    name: 'Kenyang Rame Ramen & Boba',
+    price: 'Rp 55.000',
+    min: 'Min. 8 Orang',
+    icon: 'ramen_dining',
+    features: [
+      '1 Mangkuk Yosusi Ramen Pilihan',
+      '1 Oasis Boba Milktea / Coffee',
+      'Bonus Voucher Cemilan & Free Refill Ocha',
+    ],
+    featured: false,
+    waText: 'Kenyang Rame Ramen & Boba (Rp 55.000/pax)',
+  },
+]
+
+export const RESERVATION_FAQS = [
+  {
+    q: 'Apakah reservasi meja di Oasis x Yosusi memerlukan DP?',
+    a: 'Untuk reservasi meja reguler (tanpa pre-order makanan/paket khusus), gratis tanpa DP. DP hanya diperlukan jika Anda memesan Paket Rombongan (>10 orang) atau melakukan pre-order menu agar hidangan langsung dimasak sebelum Anda tiba.',
+  },
+  {
+    q: 'Berapa minimal tamu untuk melakukan reservasi?',
+    a: 'Tidak ada minimal tamu! Anda bisa melakukan reservasi bahkan untuk 1-2 orang (misalnya untuk mengamankan spot meja WFC dengan colokan atau meja santai di akhir pekan).',
+  },
+  {
+    q: 'Bisakah saya melakukan pre-order menu sebelum datang?',
+    a: 'Tentu saja. Anda cukup mencentang opsi "Pre-order Menu" di formulir reservasi. Setelah mengirim formulir ke WhatsApp, admin kami akan mengirimkan daftar menu digital agar pesanan Anda siap tersaji tepat saat Anda tiba.',
+  },
+  {
+    q: 'Bagaimana jika saya terlambat datang dari jadwal reservasi?',
+    a: 'Kami memberikan toleransi keterlambatan hingga 15 menit. Jika ada kendala di jalan dan diperkirakan terlambat lebih dari 15 menit, mohon kabari admin via WhatsApp agar meja Anda tetap kami tahan.',
+  },
+]
